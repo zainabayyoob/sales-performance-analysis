@@ -1,0 +1,14 @@
+# Ignore the raw dataset file (it's too large for GitHub)
+*.csv
+*.xlsx
+
+# Ignore Python cache and environment files
+__pycache__/
+*.pyc
+.venv/
+env/
+.env
+
+# Ignore VS Code specific configurations
+.vscode/
+.DS_Store
